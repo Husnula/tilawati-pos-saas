@@ -1,0 +1,10 @@
+.neon
+node_modules/
+.env.local
+dist/
+akun-lokal.md
+*.pdf
+*.xlsx
+*.jpeg
+cabang tuban.png
+Screenshot_lading_page.png

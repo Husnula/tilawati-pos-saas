@@ -1,0 +1,68 @@
+﻿sku,barcode,nama,kategori,satuan,tipe,harga_het,harga_cabang,harga_rpq,harga_lembaga,diskon_min_qty,diskon_tipe,diskon_nilai,dana_tipe,dana_nilai,stok_awal,berlaku_mulai,catatan
+TLW-TILAWATI-PERAGA-1,,Tilawati Peraga 1,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TILAWATI-PERAGA-2,,Tilawati Peraga 2,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Tilawati Peraga 1
+TLW-TILAWATI-PERAGA-3,,Tilawati Peraga 3,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Tilawati Peraga 1
+TLW-TILAWATI-PERAGA-4,,Tilawati Peraga 4,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Tilawati Peraga 1
+TLW-TILAWATI-PERAGA-5,,Tilawati Peraga 5,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Tilawati Peraga 1
+TLW-TILAWATI-PERAGA-6,,Tilawati Peraga 6,Alat Peraga,eks,barang,42000,33600,36750,39900,120,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Tilawati Peraga 1
+TLW-PERAGA-TILAWATI-PAUD,,Peraga Tilawati PAUD,Alat Peraga,eks,barang,29500,19175,23600,28025,20,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KARTU-PAUD,,KARTU PAUD,Alat Peraga,eks,barang,31500,22050,25988,29925,20,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TILAWATI-PAUD,,Tilawati PAUD,Buku,eks,barang,9000,5850,7200,8550,600,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KITABATI-PAUD-1,,Kitabati PAUD 1,Buku,eks,barang,10500,7350,8662,9975,100,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KITABATI-PAUD-2,,Kitabati PAUD 2,Buku,eks,barang,10500,7350,8662,9975,100,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Kitabati PAUD 1
+TLW-TILAWATI-1,,Tilawati 1,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,
+TLW-TILAWATI-2,,Tilawati 2,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Tilawati 1
+TLW-TILAWATI-3,,Tilawati 3,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Tilawati 1
+TLW-TILAWATI-4,,Tilawati 4,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Tilawati 1
+TLW-TILAWATI-5,,Tilawati 5,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Tilawati 1
+TLW-TILAWATI-6,,Tilawati 6,Buku,eks,barang,9000,5580,6750,8100,2000,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Tilawati 1
+TLW-TILAWATI-REMAJA,,Tilawati Remaja,Buku,eks,barang,21500,13975,17200,20425,150,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KITABATI-1,,Kitabati 1,Buku,eks,barang,8000,5600,6600,7600,600,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KITABATI-2,,Kitabati 2,Buku,eks,barang,8000,5600,6600,7600,600,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Kitabati 1
+TLW-KITABATI-3,,Kitabati 3,Buku,eks,barang,8000,5600,6600,7600,600,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Kitabati 1
+TLW-KITABATI-4,,Kitabati 4,Buku,eks,barang,8000,5600,6600,7600,600,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Kitabati 1
+TLW-KITABATI-5,,Kitabati 5,Buku,eks,barang,8000,5600,6600,7600,600,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Kitabati 1
+TLW-KITABATI-QURAN-JUZ-1-5,,Kitabati Qur'an Juz 1-5,Buku,eks,barang,34000,23800,28050,32300,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KITABATY-QURAN-PER-JUZ,,Kitabaty Qur'an Per Juz,Buku,eks,barang,9000,7200,7650,8550,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TAJWID,,Tajwid,Buku,eks,barang,6000,3900,4800,5700,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-KURIKULUM,,Kurikulum,Buku,eks,barang,9000,5850,7200,8550,100,persen,5.0,persen,3.0,,2026-06-01,
+TLW-RAPORT-TILAWATI,,Raport Tilawati,Buku,eks,barang,5500,3575,4400,5225,300,persen,4.0,persen,3.0,,2026-06-01,
+TLW-RAPORT-QURAN,,Raport Qur'an,Buku,eks,barang,5500,3575,4400,5225,300,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Raport Tilawati
+TLW-BPS-TILAWATI,,BPS Tilawati,Buku,eks,barang,3500,2275,2800,3325,600,persen,4.0,persen,3.0,,2026-06-01,
+TLW-BPS-QURAN,,BPS Qur'an,Buku,eks,barang,3500,2275,2800,3325,600,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: BPS Tilawati
+TLW-MAKHROJ-DAN-SIFAT-HURUF,,Makhroj & Sifat Huruf,Buku,eks,barang,8000,5200,6400,7600,100,persen,4.0,persen,3.0,,2026-06-01,
+TLW-STRATEGI-METODELOGI-TILAWATI,,Strategi / Metodelogi Tilawati,Buku,eks,barang,9000,5850,7200,8550,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-PANDUAN-TEKNIK-MUNAQOSYAH,,Panduan Teknik Munaqosyah,Buku,eks,barang,6000,3900,4800,5700,100,persen,4.0,persen,3.0,,2026-06-01,
+TLW-MATERI-HAFALAN,,Materi Hafalan,Buku,eks,barang,7000,4550,5600,6650,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-PAI,,PAI,Buku,eks,barang,7000,4900,5775,6650,100,persen,4.0,persen,3.0,,2026-06-01,
+TLW-HARD-COVER,,Hard Cover,Alat Peraga,eks,barang,56500,36725,45200,53675,150,persen,4.0,persen,3.0,,2026-06-01,
+TLW-WAQOF-IBTIDA-JUZ-1-S-D-30,,Waqof Ibtida' (Juz 1 s/d 30),Buku,eks,barang,7000,4550,5600,6650,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-1,,Terjemah Lafdziyah Juz 1 jld 1,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-2,,Terjemah Lafdziyah Juz 1 jld 2,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-3,,Terjemah Lafdziyah Juz 1 jld 3,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-4,,Terjemah Lafdziyah Juz 1 jld 4,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-5,,Terjemah Lafdziyah Juz 1 jld 5,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDZIYAH-JUZ-1-JLD-6,,Terjemah Lafdziyah Juz 1 jld 6,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-1,,Terjemah Lafdiyah Juz 30 jld 1,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-2,,Terjemah Lafdiyah Juz 30 jld 2,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-3,,Terjemah Lafdiyah Juz 30 jld 3,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-4,,Terjemah Lafdiyah Juz 30 jld 4,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-19,,Terjemah Lafdiyah Juz 30 jld 19,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-TERJEMAH-LAFDIYAH-JUZ-30-JLD-20,,Terjemah Lafdiyah Juz 30 jld 20,Buku,eks,barang,17000,11050,13600,16150,200,persen,4.0,persen,3.0,,2026-06-01,harga ikut seri: Terjemah Lafdziyah Juz 1 jld 1
+TLW-KEY-ANDROID-TILAWATI-JILID,,KEY Android Tilawati Jilid,Lisensi,paket,non-stok,10000,,,,,,,,,,2026-06-01,
+TLW-KEY-ANDROID-TILAWATI-REMAJA,,KEY Android Tilawati Remaja,Lisensi,paket,non-stok,30000,,,,,,,,,,2026-06-01,
+TLW-KEY-ANDROID-GHORIB-MUSYKILAT,,KEY Android Ghorib Musykilat,Lisensi,paket,non-stok,30000,,,,,,,,,,2026-06-01,harga ikut seri: KEY Android Tilawati Remaja
+TLW-AL-QURAN-WAQOF-IBTIDAK-30-JUZ,,AL QURAN WAQOF IBTIDAK 30 JUZ,Buku,eks,barang,96000,62400,76800,91200,50,persen,4.0,persen,3.0,,2026-06-01,
+TLW-TAHFID-JUZ-123456789102829-DAN-30,,"Tahfid juz 1,2,3,4,5,6,7,8,9,10,28,29 dan 30",Buku,eks,barang,9000,5850,7200,8550,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-BUKU-PINTAR-1,,Buku Pintar 1,Buku,eks,barang,9000,5850,7200,8550,600,persen,4.0,persen,5.0,,2026-06-01,
+TLW-BUKU-PINTAR-2,,Buku Pintar 2,Buku,eks,barang,9000,5850,7200,8550,600,persen,4.0,persen,5.0,,2026-06-01,harga ikut seri: Buku Pintar 1
+TLW-PANDUAN-7-LAGU,,Panduan 7 Lagu,Buku,eks,barang,9000,6660,8010,,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-BATIK-SANTRI-HIJAU,,Batik Santri (Hijau),Seragam,eks,barang,43000,,,,,,,nominal,1000,,2026-06-01,
+TLW-BATIK-GURU-COKLAT,,Batik Guru (Coklat),Seragam,eks,barang,66000,,,,,,,nominal,1000,,2026-06-01,
+TLW-BUKU-MUTIARA-HIKMAH-PECINTA-AL-QURAN,,Buku Mutiara Hikmah Pecinta Al-Qur'an,Buku,eks,barang,11500,6900,8625,10350,200,persen,4.0,persen,3.0,,2026-06-01,
+TLW-AL-QURAN-HAFALAN,,AL QURAN HAFALAN,Buku,eks,barang,96000,86400,91200,,,,,persen,3.0,,2026-06-01,
+TLW-BUKU-PRESTASI-TAHFIDZ,,Buku Prestasi Tahfidz,Buku,eks,barang,8500,5525,6800,8075,600,persen,4.0,persen,3.0,,2026-06-01,
+TLW-SONGKOK-TILAWATI,,Songkok Tilawati,Seragam,eks,barang,,,,,,,,nominal,500,,2026-06-01,"harga belum ada, wajib diisi sebelum dijual"
+TLW-SARUNG-TILAWATI-SANTRI,,Sarung Tilawati (Santri),Seragam,eks,barang,70000,,,,10,nominal,3000,,,,2026-06-01,
+TLW-SARUNG-TILAWATI-DEWASA,,Sarung Tilawati (Dewasa),Seragam,eks,barang,90000,,,,10,nominal,5000,,,,2026-06-01,
+TLW-AL-QURAN-UKURAN-A4,,AL QURAN ukuran A4,Buku,eks,barang,154500,100425,123600,146775,50,persen,4.0,persen,3.0,,2026-06-01,

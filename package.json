@@ -1,0 +1,21 @@
+{
+  "name": "tilawati-store",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Tilawati Store — prototipe POS SaaS + backend minimal (Node.js + Neon Postgres)",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.local backend/server.js",
+    "dev": "node --watch --env-file-if-exists=.env.local backend/server.js",
+    "db:migrate": "node --env-file-if-exists=.env.local backend/migrate.js",
+    "build:site": "node scripts/build-site.js",
+    "deploy": "npm run build:site && wrangler pages deploy dist --project-name tilawati-store"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.21",
+    "@neon/env": "^2.1.24",
+    "pg": "^8.23.1"
+  }
+}

@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04140E" />
+
+    <title>Tilawati Store — Kasir, Stok &amp; Laba untuk Toko Kitab</title>
+    <meta
+      name="description"
+      content="Aplikasi kasir dan stok untuk toko kitab. Catat penjualan, potong stok, dan lihat laba dalam satu transaksi. Mulai Rp49.000/bulan, trial 14 hari tanpa kartu."
+    />
+    <link rel="canonical" href="https://tilawati-store.pages.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tilawati Store" />
+    <meta property="og:title" content="Penjualan tertib. Stok akurat. Laba terlihat." />
+    <meta
+      property="og:description"
+      content="Kasir, stok, pelanggan, dan laba toko kitab dalam satu aplikasi. Trial 14 hari tanpa kartu."
+    />
+    <meta property="og:image" content="https://tilawati-store.pages.dev/assets/dashboard.png" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:url" content="https://tilawati-store.pages.dev/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Lewati ke isi</a>
+
+    <!-- ------------------------------------------------------------
+         NAVIGASI
+    ------------------------------------------------------------- -->
+    <header class="nav" id="nav">
+      <div class="wrap nav-inner">
+        <a class="nav-brand" href="#top" aria-label="Tilawati Store — beranda">
+          <span class="logo-tile"><img src="assets/logo.png" alt="" width="48" height="48" /></span>
+          <span class="brand-word">Tilawati<span>Store</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="#fitur">Fitur</a>
+          <a href="#harga">Harga</a>
+          <a href="#demo">Demo</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="link-muted" href="/app/">Masuk</a>
+          <button class="btn btn-gold btn-sm" type="button" data-open-trial>Coba gratis</button>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMobile" data-nav-toggle>
+            <span class="sr-only">Buka menu</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-mobile" id="navMobile" hidden>
+        <a href="#fitur">Fitur</a>
+        <a href="#harga">Harga</a>
+        <a href="#demo">Demo</a>
+        <a href="#faq">FAQ</a>
+        <a href="/app/">Masuk</a>
+        <button class="btn btn-gold btn-block" type="button" data-open-trial>Coba gratis 14 hari</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ------------------------------------------------------------
+           HERO
+      ------------------------------------------------------------- -->
+      <section class="hero" id="top">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="dot"></span>Aplikasi kasir &amp; stok untuk toko kitab</p>
+            <h1 class="hero-title">
+              Penjualan tertib.<br />
+              Stok akurat.<br />
+              <em>Laba terlihat.</em>
+            </h1>
+            <p class="hero-lead">
+              Tilawati Store mencatat penjualan, memotong stok, dan menghitung laba dalam satu
+              transaksi. Tanpa rekap ulang di Excel, tanpa buku tulis kedua.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-gold btn-lg" type="button" data-open-trial>
+                Coba gratis 14 hari
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </button>
+              <a class="btn btn-ghost-light btn-lg" href="/app/">Lihat demo</a>
+            </div>
+            <p class="hero-note">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Trial 14 hari</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tanpa kartu kredit</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Berhenti kapan saja</span>
+            </p>
+          </div>
+
+          <figure class="hero-shot">
+            <div class="shot-frame">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">tilawatistore.id/app</span>
+                <span class="shot-live"><i></i>demo</span>
+              </div>
+              <img
+                src="assets/dashboard.png"
+                alt="Dashboard Tilawati Store menampilkan penjualan hari ini, laba kotor, dana pembinaan, dan stok minimum"
+                width="1600"
+                height="1000"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+            <figcaption>Dashboard toko · data demo Toko Kitab Al-Hikmah</figcaption>
+          </figure>
+        </div>
+
+        <div class="wrap">
+          <ul class="hero-facts">
+            <li><span class="fact-k">Nota</span><span class="fact-v">A4 &amp; thermal 58 mm</span></li>
+            <li><span class="fact-k">Harga</span><span class="fact-v">4 tier otomatis</span></li>
+            <li><span class="fact-k">Data</span><span class="fact-v">Terpisah per toko</span></li>
+            <li><span class="fact-k">Akses</span><span class="fact-v">Laptop, tablet, HP</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           MASALAH
+      ------------------------------------------------------------- -->
+      <section class="section" id="masalah">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Masalahnya</p>
+            <h2>Tiga hal yang paling sering bocor di toko kitab</h2>
+            <p class="section-sub">
+              Bukan karena pemiliknya kurang teliti. Tapi karena catatannya memang tersebar di
+              tiga tempat berbeda.
+            </p>
+          </div>
+
+          <div class="problem-grid">
+            <article class="problem">
+              <span class="problem-no">01</span>
+              <h3>Harga beda-beda diingat manual</h3>
+              <p>
+                Eceran, reseller, lembaga, dan RPQ punya harga sendiri. Salah satu tertukar,
+                margin langsung habis.
+              </p>
+            </article>
+            <article class="problem">
+              <span class="problem-no">02</span>
+              <h3>Stok di buku, jualan di kasir, laba di kepala</h3>
+              <p>
+                Tiga catatan terpisah. Cocokkan di akhir bulan, sering tidak ketemu selisihnya.
+              </p>
+            </article>
+            <article class="problem">
+              <span class="problem-no">03</span>
+              <h3>Fee RPQ dan Dana Pembinaan lupa ditagih</h3>
+              <p>
+                Uangnya kecil per nota, tapi menumpuk jadi jutaan yang tidak pernah masuk kas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           SOLUSI
+      ------------------------------------------------------------- -->
+      <section class="section section-dark" id="solusi">
+        <div class="wrap">
+          <div class="section-head section-head-inline">
+            <div>
+              <p class="kicker kicker-light">Caranya</p>
+              <h2>Satu transaksi, empat catatan beres</h2>
+            </div>
+            <p class="section-sub light">
+              Begitu nota dicetak, Tilawati Store langsung memperbarui semuanya. Tidak ada rekap
+              ulang, tidak ada angka yang diketik dua kali.
+            </p>
+          </div>
+
+          <ol class="flow">
+            <li class="flow-step">
+              <span class="flow-no">1</span>
+              <h3>Nota &amp; faktur</h3>
+              <p>Kop, logo, dan rekening toko Anda sendiri — bukan merek kami.</p>
+            </li>
+            <li class="flow-step">
+              <span class="flow-no">2</span>
+              <h3>Stok</h3>
+              <p>Berkurang otomatis, dengan kartu stok yang bisa diaudit.</p>
+            </li>
+            <li class="flow-step">
+              <span class="flow-no">3</span>
+              <h3>Kas</h3>
+              <p>Tunai dan transfer masuk ke buku kas, siap tutup periode.</p>
+            </li>
+            <li class="flow-step">
+              <span class="flow-no">4</span>
+              <h3>Laba</h3>
+              <p>HPP, diskon, dan Dana Pembinaan dihitung per nota.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           FITUR
+      ------------------------------------------------------------- -->
+      <section class="section" id="fitur">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Fitur</p>
+            <h2>Yang benar-benar dipakai setiap hari</h2>
+            <p class="section-sub">
+              Bukan daftar fitur panjang. Hanya yang muncul di meja kasir dan di pembukuan
+              akhir bulan.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/><path d="M12 16h.01"/></svg>
+              </span>
+              <h3>Kasir cepat</h3>
+              <p>Cari atau scan produk, atur qty, bayar tunai atau transfer, lalu cetak nota A4 maupun thermal 58 mm.</p>
+            </article>
+
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12 12 20l-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+              </span>
+              <h3>Empat tingkat harga</h3>
+              <p>Eceran, reseller, lembaga, dan RPQ tersimpan per produk. Harga menyesuaikan jenis pembeli secara otomatis.</p>
+            </article>
+
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v8a2 2 0 0 1-1 1.7l-7 4a2 2 0 0 1-2 0l-7-4A2 2 0 0 1 3 16V8a2 2 0 0 1 1-1.7l7-4a2 2 0 0 1 2 0l7 4A2 2 0 0 1 21 8z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+              </span>
+              <h3>Stok &amp; opname</h3>
+              <p>Penerimaan barang, penjualan, retur, dan opname tercatat di satu kartu stok yang sama.</p>
+            </article>
+
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <h3>Pelanggan &amp; fee RPQ</h3>
+              <p>Data lembaga, sekolah, dan RPQ lengkap dengan rekap fee yang belum diserahkan.</p>
+            </article>
+
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H5a2 2 0 0 1 0-4h12v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7H5"/><path d="M16 13h.01"/></svg>
+              </span>
+              <h3>Buku kas &amp; laba</h3>
+              <p>Pengeluaran, tutup periode, dan laba bersih — bukan hanya omzet di layar.</p>
+            </article>
+
+            <article class="feature">
+              <span class="feature-ico" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="11" width="3" height="7" rx="1"/><rect x="12" y="7" width="3" height="11" rx="1"/><rect x="17" y="13" width="3" height="5" rx="1"/></svg>
+              </span>
+              <h3>Laporan &amp; ekspor</h3>
+              <p>Laporan penjualan, stok, dan laba per periode. Ekspor CSV/PDF untuk arsip atau pembukuan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           DEMO / TANGKAPAN LAYAR
+      ------------------------------------------------------------- -->
+      <section class="section section-sunken" id="demo">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Lihat sendiri</p>
+            <h2>Coba tanpa daftar, tanpa penjelasan panjang</h2>
+            <p class="section-sub">
+              Prototipe memakai data contoh toko kitab. Semua tombol bisa diklik — termasuk
+              kasir, cetak nota, dan laporan.
+            </p>
+          </div>
+
+          <div class="split">
+            <div class="split-copy">
+              <h3>Dari pilih pelanggan sampai nota tercetak</h3>
+              <p>
+                Tier harga menyesuaikan jenis pembeli. Diskon kuantitas, Dana Pembinaan, dan fee
+                RPQ dihitung saat itu juga — bukan setelah toko tutup.
+              </p>
+              <ul class="ticks">
+                <li>Keranjang dengan qty dan diskon otomatis</li>
+                <li>Pembayaran tunai atau transfer</li>
+                <li>Nota thermal 58 mm siap cetak</li>
+                <li>Stok berkurang setelah transaksi</li>
+              </ul>
+              <a class="btn btn-dark" href="/app/">Buka demo kasir</a>
+            </div>
+            <figure class="split-shot">
+              <img
+                src="assets/kasir.png"
+                alt="Layar kasir Tilawati Store dengan keranjang tiga produk dan ringkasan pembayaran"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Kasir · keranjang, tier harga, dan ringkasan pembayaran</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           UNTUK SIAPA
+      ------------------------------------------------------------- -->
+      <section class="section" id="untuk-siapa">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Untuk siapa</p>
+            <h2>Cocok untuk usaha yang mulai sulit diingat</h2>
+          </div>
+
+          <div class="persona-grid">
+            <article class="persona">
+              <h3>Toko kitab mandiri</h3>
+              <p>Satu–dua orang, transaksi harian, ingin tahu laba tanpa menunggu akhir bulan.</p>
+              <ul class="ticks ticks-sm">
+                <li>Kasir &amp; struk</li>
+                <li>Stok opname</li>
+                <li>Laporan bulan berjalan</li>
+              </ul>
+            </article>
+            <article class="persona">
+              <h3>Cabang distribusi &amp; RPQ</h3>
+              <p>Kiriman ke lembaga, harga bertingkat, fee wilayah yang harus tertagih.</p>
+              <ul class="ticks ticks-sm">
+                <li>Harga lembaga &amp; RPQ</li>
+                <li>Rekap fee</li>
+                <li>Faktur berkop sendiri</li>
+              </ul>
+            </article>
+            <article class="persona">
+              <h3>Koperasi madrasah / pesantren</h3>
+              <p>Beberapa petugas, banyak SKU, perlu pembukuan yang bisa diperiksa pengurus.</p>
+              <ul class="ticks ticks-sm">
+                <li>Multi-pengguna</li>
+                <li>Buku kas &amp; tutup periode</li>
+                <li>Jejak audit</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           HARGA
+      ------------------------------------------------------------- -->
+      <section class="section section-sunken" id="harga">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Harga</p>
+            <h2>Harga jujur, tanpa biaya tersembunyi</h2>
+            <p class="section-sub">
+              Mulai Rp49.000/bulan. Berhenti kapan saja — data tetap milik Anda.
+            </p>
+          </div>
+
+          <div class="price-grid">
+            <article class="price-card">
+              <header class="price-head">
+                <h3>Basic</h3>
+                <p>Untuk operasional toko sehari-hari</p>
+                <div class="price"><span class="price-cur">Rp</span>49.000<span class="price-per">/bulan</span></div>
+              </header>
+              <ul class="price-list">
+                <li>Kasir, struk, dan faktur</li>
+                <li>Produk dengan 4 tingkat harga</li>
+                <li>Stok &amp; opname</li>
+                <li>Pelanggan, lembaga &amp; RPQ</li>
+                <li>Pengeluaran (maks. 20 entri)</li>
+                <li>Laporan bulan berjalan</li>
+                <li>2 pengguna · 2 rekening · logo sendiri</li>
+              </ul>
+              <button class="btn btn-outline btn-block" type="button" data-open-trial data-plan="basic">Pilih Basic</button>
+            </article>
+
+            <article class="price-card price-card-dark">
+              <span class="price-flag">Disarankan</span>
+              <header class="price-head">
+                <h3>Lengkap</h3>
+                <p>Untuk toko yang perlu pembukuan</p>
+                <div class="price"><span class="price-cur">Rp</span>99.000<span class="price-per">/bulan</span></div>
+              </header>
+              <ul class="price-list">
+                <li>Semua isi paket Basic</li>
+                <li>Pengeluaran tanpa batas</li>
+                <li>Buku kas &amp; tutup periode</li>
+                <li>Rekap fee RPQ</li>
+                <li>Semua laporan + ekspor CSV/PDF</li>
+                <li>Impor produk dari Excel</li>
+                <li>Jejak audit 90 hari</li>
+                <li>6 pengguna · rekening tanpa batas</li>
+                <li>Tanpa tulisan “Powered by” di struk</li>
+              </ul>
+              <button class="btn btn-gold btn-block" type="button" data-open-trial data-plan="lengkap">Pilih Lengkap</button>
+            </article>
+          </div>
+
+          <div class="price-notes">
+            <p>
+              <strong>Bayar tahunan:</strong> 10 bulan, gratis 2 bulan — Basic Rp490.000/tahun,
+              Lengkap Rp990.000/tahun.
+            </p>
+            <p>Harga perkenalan; pelanggan awal dikunci 12 bulan. Harga belum termasuk PPN.</p>
+            <p>Trial 14 hari tanpa kartu. Setelah trial, data tetap tersimpan meski tidak melanjutkan.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           FAQ
+      ------------------------------------------------------------- -->
+      <section class="section" id="faq">
+        <div class="wrap faq-wrap">
+          <div class="faq-head">
+            <p class="kicker">Tanya jawab</p>
+            <h2>Yang biasanya ditanyakan dulu</h2>
+            <p class="section-sub">
+              Belum terjawab? Kirim pesan — kami balas pada jam layanan.
+            </p>
+            <a class="link-arrow" href="mailto:halo@tilawatistore.id">halo@tilawatistore.id</a>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Apakah perlu instal aplikasi?</summary>
+              <div class="faq-body">
+                <p>Tidak. Buka lewat browser di laptop, tablet, atau HP. Kasir tetap bisa dipakai di perangkat murah.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Bagaimana kalau internet mati?</summary>
+              <div class="faq-body">
+                <p>Aplikasi membutuhkan koneksi saat mencatat transaksi. Untuk koneksi yang tidak stabil, kami sarankan paket data cadangan; struk yang sudah terbit tetap bisa dicetak ulang.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apakah data saya bercampur dengan toko lain?</summary>
+              <div class="faq-body">
+                <p>Tidak. Setiap tenant punya data terpisah di database. Anda bisa mengekspor data kapan saja.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Bisa dipakai beberapa orang sekaligus?</summary>
+              <div class="faq-body">
+                <p>Bisa. Basic untuk 2 pengguna, Lengkap untuk 6 — dengan peran Kasir, Admin Toko, dan Pengawas.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apa yang terjadi kalau saya berhenti bayar?</summary>
+              <div class="faq-body">
+                <p>Ada masa tenggang 7 hari. Setelah itu akun menjadi baca-saja: data tetap bisa dilihat dan diekspor, transaksi baru dikunci. Data tidak dihapus.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apakah harga bisa naik?</summary>
+              <div class="faq-body">
+                <p>Harga yang berlaku saat Anda mulai dikunci untuk 12 bulan. Kenaikan hanya berlaku untuk perpanjangan berikutnya, dengan pemberitahuan sebelumnya.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Bisa impor produk dari Excel?</summary>
+              <div class="faq-body">
+                <p>Bisa, di paket Lengkap. Untuk paket Basic, produk bisa ditambahkan manual atau dibantu saat onboarding.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Bagaimana cara mulai?</summary>
+              <div class="faq-body">
+                <p>Isi nama toko dan nomor WhatsApp, lalu Anda langsung masuk ke akun trial 14 hari. Tanpa kartu kredit.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ------------------------------------------------------------
+           CTA PENUTUP
+      ------------------------------------------------------------- -->
+      <section class="cta-final">
+        <div class="wrap cta-inner">
+          <div>
+            <p class="kicker kicker-light">Mulai</p>
+            <h2>Mulai dari satu nota hari ini</h2>
+            <p class="cta-sub">
+              Coba semua fitur selama 14 hari. Kalau tidak cocok, berhenti — data tetap milik Anda.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn-gold btn-lg" type="button" data-open-trial>Coba gratis 14 hari</button>
+            <a class="btn btn-ghost-light btn-lg" href="/app/">Lihat demo</a>
+            <p class="cta-note">Tanpa kartu kredit · tanpa kontrak · dibantu setup via WhatsApp</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ------------------------------------------------------------
+         FOOTER
+    ------------------------------------------------------------- -->
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <a class="nav-brand" href="#top" aria-label="Tilawati Store">
+            <span class="logo-tile"><img src="assets/logo.png" alt="" width="48" height="48" /></span>
+            <span class="brand-word">Tilawati<span>Store</span></span>
+          </a>
+          <p>Kasir, stok, dan pembukuan untuk toko kitab serta cabang distribusi Tilawati.</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Produk">
+          <h3>Produk</h3>
+          <a href="#fitur">Fitur</a>
+          <a href="#harga">Harga</a>
+          <a href="/app/">Demo</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Kontak</h3>
+          <a href="mailto:halo@tilawatistore.id">halo@tilawatistore.id</a>
+          <a href="/app/">Masuk ke aplikasi</a>
+          <span class="muted-line">Senin–Sabtu, 08.00–17.00 WIB</span>
+        </div>
+      </div>
+
+      <div class="wrap footer-bottom">
+        <p>© <span data-year>2026</span> Tilawati Store. Dibuat untuk toko kitab dan cabang distribusi Tilawati.</p>
+        <p class="footer-small">Harga belum termasuk PPN. Data demo pada prototipe bersifat fiktif.</p>
+      </div>
+    </footer>
+
+    <!-- ------------------------------------------------------------
+         DIALOG TRIAL
+    ------------------------------------------------------------- -->
+    <dialog class="trial" id="trialDialog" aria-labelledby="trialTitle">
+      <form method="dialog" class="trial-card" id="trialForm" novalidate>
+        <button class="trial-close" type="button" data-close-trial aria-label="Tutup">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+
+        <div class="trial-head">
+          <p class="kicker">Trial 14 hari</p>
+          <h2 id="trialTitle">Mulai dari toko Anda</h2>
+          <p class="trial-sub">Isi empat hal ini. Kami bantu memasukkan produk pertama lewat WhatsApp.</p>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Nama toko</span>
+            <input name="store" type="text" autocomplete="organization" placeholder="mis. Toko Kitab Al-Hikmah" required />
+          </label>
+          <label class="field">
+            <span>Nama Anda</span>
+            <input name="name" type="text" autocomplete="name" placeholder="Nama pemilik / pengurus" required />
+          </label>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Nomor WhatsApp</span>
+            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" required />
+          </label>
+          <label class="field">
+            <span>Kota</span>
+            <input name="city" type="text" autocomplete="address-level2" placeholder="mis. Sidoarjo" required />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Paket percobaan</span>
+          <select name="plan">
+            <option value="basic">Basic — Rp49.000/bulan</option>
+            <option value="lengkap" selected>Lengkap — Rp99.000/bulan</option>
+          </select>
+        </label>
+
+        <p class="trial-error" id="trialError" role="alert" hidden></p>
+
+        <button class="btn btn-dark btn-block" type="submit">Buat akun trial</button>
+        <p class="trial-note">Kami hanya memakai nomor Anda untuk membantu setup. Tidak ada spam.</p>
+
+        <div class="trial-done" id="trialDone" hidden>
+          <h3>Permintaan trial siap</h3>
+          <p id="trialDoneText"></p>
+          <a class="btn btn-dark btn-block" id="trialSend" href="#" target="_blank" rel="noopener">Buka WhatsApp</a>
+          <button class="btn btn-outline btn-block" type="button" data-close-trial>Nanti saja</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="landing.js"></script>
+  </body>
+</html>
