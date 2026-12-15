@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#04140E" />
+    <meta
+      name="description"
+      content="Tilawati Store — aplikasi kasir & stok untuk toko kitab dan cabang distribusi. Prototipe demo."
+    />
+    <title>Tilawati Store — Kasir &amp; Stok Toko</title>
+    <script>
+      /* Saat diakses tanpa garis miring (/app), arahkan aset relatif ke /app/. */
+      (function () {
+        var p = location.pathname;
+        if (p === "/app" || p === "/app/index.html") {
+          var b = document.createElement("base");
+          b.href = "/app/";
+          document.head.appendChild(b);
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/logo.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="dialog-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+    <!-- Area cetak: hanya dokumen yang tercetak -->
+    <div id="print-root" class="print-root" aria-hidden="true"></div>
+
+    <!-- Data & mesin harga -->
+    <script src="util.js"></script>
+    <script src="data.js"></script>
+    <script src="plan.js"></script>
+    <!-- Layar per modul -->
+    <script src="views-dashboard.js"></script>
+    <script src="views-kasir.js"></script>
+    <script src="views-produk.js"></script>
+    <script src="views-stok.js"></script>
+    <script src="views-pelanggan.js"></script>
+    <script src="views-laporan.js"></script>
+    <script src="views-invoice.js"></script>
+    <script src="views-keuangan.js"></script>
+    <script src="views-pengaturan.js"></script>
+    <script src="views-platform.js"></script>
+    <!-- Kerangka & event -->
+    <script src="ui.js"></script>
+    <script src="events.js"></script>
+    <!-- Opsional: sinkron identitas tenant dari backend /api (abaikan bila offline) -->
+    <script src="api.js"></script>
+  </body>
+</html>
